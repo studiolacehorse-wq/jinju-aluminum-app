@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1d4a6e"/>
+  <rect x="136" y="96" width="240" height="320" rx="10" fill="none" stroke="#ffffff" stroke-width="22"/>
+  <line x1="136" y1="236" x2="376" y2="236" stroke="#ffffff" stroke-width="16"/>
+  <path d="M164 400 L256 262 L348 400" fill="none" stroke="#e8a25a" stroke-width="14" stroke-linejoin="round"/>
+  <text x="256" y="200" text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-weight="800" font-size="92" fill="#ffffff">진주</text>
+</svg>
